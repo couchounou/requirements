@@ -36,12 +36,12 @@ folium
 geocoder==1.38.1
 geographiclib==2.0
 geopy==2.4.1
-google-api-core==2.19.0
-google-api-python-client==2.127.0
-google-auth==2.29.0
-google-auth-httplib2==0.2.0
-googleapis-common-protos==1.63.0
+google-api-core
+google-api-python-client
+google-auth
 google_auth_oauthlib
+google-auth-httplib2
+googleapis-common-protos
 h11==0.14.0
 h3==3.7.7
 h5py
